@@ -1,0 +1,6 @@
+{
+  "name": "AgriConnect India",
+  "description": "A modern, responsive full-stack government digital portal connecting Indian farmers and traders with real-time mandi prices, news alerts, scheme matching tools, and direct commodity sales.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
